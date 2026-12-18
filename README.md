@@ -87,6 +87,6 @@ El código fue escrito por mí, utilizando inteligencia artificial como apoyo pa
 
 ## Autor
 
-**Emmanuel Blandón**
+**EmmaRingo**
 
 [GitHub](https://github.com/emmaringo)
