@@ -1,0 +1,11 @@
+id,fecha,producto,categoria,cantidad,precio
+1,2026-12-01,Teclado,Perifericos,2,80000
+2,2026-12-01,Mouse,Perifericos,5,45000
+3,2026-12-02,Monitor,Pantallas,1,650000
+4,2026-12-03,Audifonos,Audio,3,120000
+5,2026-12-03,Teclado,Perifericos,4,80000
+6,2026-12-04,Mouse,Perifericos,2,45000
+7,2026-12-05,Monitor,Pantallas,2,650000
+8,2026-12-05,Audifonos,Audio,1,120000
+9,2026-12-06,Webcam,Perifericos,3,150000
+10,2026-12-07,Teclado,Perifericos,1,80000
